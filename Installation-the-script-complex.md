@@ -1,5 +1,5 @@
 Here is instruction for Windows. If you wish to install the script complex to OS X, you have to clarify the Scripts path on OS X. I am Windows user and had developed this scripts there.
-1. Download this repository to your computer.
+1. [Download this repository](https://github.com/outsidepro-arts/Properties_Ribbon/archive/main.zip) to your computer.
 2. Unpack  the archive you got to REAPER scripts folder. The REAPER scripts folder can be found at %appdata%\REAPER\Scripts\. %appdata% - is the environment variable of current user Roaming folder. You may open this using Windows+R keyboard shortcut and paste above path there.
 3. Launch REAPER and execute the action "Show actions list". It can be executed from Actions menu also.
 4. Press the button "New action..."
