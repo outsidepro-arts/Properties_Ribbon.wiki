@@ -29,7 +29,7 @@ track properties have three categories: Visual properties, Playback properties, 
 #### 4.2 ####
 Item properties have three categories: Visual properties, Item properties, and Current take properties.
 
-Try switching the layout category by running the <code>Set Properties Ribbon to track, master track, item or envelope properties script depending on focus and report them.lua</code> again on the same element type you ran it on the first time. If there are no categories in this layout, the script will inform you about this.
+You may Switch the layout category by running the <code>Next category of active layout in the properties ribbon.lua</code> to go to the next category or <code>Previous category of active layout in the properties ribbon.lua</code> to go to previous category. If there are no categories in this layout, the script will inform you about this.
 
 ### 5 ###
 When you have found the property you need using the scripts specified in steps 3 and 4 and been hear with their value, you can change it:
