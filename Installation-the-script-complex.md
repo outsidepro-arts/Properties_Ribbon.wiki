@@ -4,5 +4,5 @@ Here is instruction for Windows. If you wish to install the script complex to OS
 3. Launch REAPER and execute the action "Show actions list". It can be executed from Actions menu also.
 4. Press the button "New action..."
 5. Press "Load ReaScript..." in the dropdown menu.
-6. Navigate to newly coppied folder and select all files with extension .lua in the first folder level. The folder "engine" is not needs to be imported.
-7. find all selected scripts in the actions list and asign the needed shortcut for each of. The scripts description can be found at scripts description wiki page.
+6. Navigate to newly coppied folder and select required and extended scripts files you need. [Scripts description wiki page](../Scripts-description) will help you to decide what you want. The folder "engine" is not needs to be imported.
+7. find all selected scripts in the actions list and asign the needed shortcut for each of. The scripts description can be found at [Scripts description wiki page](../Scripts-description).
