@@ -1,7 +1,7 @@
 Here is order of action which help to understand the using paradigm the Properties Ribbon scripts complex.
 
 ## General purpose of the complex ##
-The Properties Ribbon complex is designed to report the properties of the track, master track, item and envelope point (the latter has not yet been implemented), as well as changing them. The script also involves programming your own cases of properties and activating them using separate scripts.
+The Properties Ribbon complex is designed to report the properties of the track, master track, item and envelope point, as well as changing them. The script also involves programming your own cases of properties and activating them using separate scripts.
 
 ## Step by step use ##
 If you want to view or change the value of any property of a track, master track or item, read the steps below
